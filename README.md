@@ -125,29 +125,12 @@ flowchart LR
 ```
 </details>
 
-## Community & contributing
-
-- **Docs**: all docs and a suggested reading order are in the [docs index](docs/README.en.md)
-- **Report a problem**: [open an issue](https://github.com/DanielFirmans/Nicole/issues/new/choose); About › Send feedback in the app can attach diagnostics
-- **Contribute**: pull requests and issue reports are welcome — see the [contributing guide](.github/CONTRIBUTING.md)
-
-<p align="center">⭐ If Nicole saves you time, give it a star — it helps more people find it.</p>
-
-## Star History
-
-<a href="https://star-history.com/#DanielFirmans/Nicole&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=DanielFirmans/Nicole&type=Date&theme=dark" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=DanielFirmans/Nicole&type=Date" width="600" />
-  </picture>
-</a>
-
 ## Contributors
 
 Maintained by **DanielFirmans** (forked from Apache-2.0 upstream [Mika](https://github.com/wangzan101/Mika)):
 
 <a href="https://github.com/DanielFirmans/Nicole/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=DanielFirmans/Nicole&max=100&columns=12" alt="Contributors" />
+
 </a>
 
 ## License
