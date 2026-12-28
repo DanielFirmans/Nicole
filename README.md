@@ -13,20 +13,8 @@ Native Nicole + **OpenCode** engine (with scoped Focus Profile memory), **Prism 
 <a href="https://github.com/DanielFirmans/Nicole"><img src="https://img.shields.io/github/stars/DanielFirmans/Nicole?style=flat&logo=github&label=Star&color=FFD700" alt="Star" /></a> <a href="https://github.com/DanielFirmans/Nicole/releases"><img src="https://img.shields.io/github/downloads/DanielFirmans/Nicole/total?label=downloads&color=2ea043" alt="downloads" /></a> <a href="https://github.com/DanielFirmans/Nicole/releases/latest"><img src="https://img.shields.io/github/v/release/DanielFirmans/Nicole?include_prereleases&label=version" alt="version" /></a>
 
 <sub>Open source fork of <a href="https://github.com/wangzan101/Mika">Mika</a> (Apache-2.0) · <code>com.ellcrp.nicole</code> · <code>app.nicole.crp</code> · No server · No root · X: <a href="https://x.com/NeonSCE">@NeonSCE</a></sub>
-## Call it from anywhere
 
-<table>
-<tr>
-<td align="center" width="26%"><img src="docs/media/readme/remote-wechat.webp" width="180" alt="In WeChat, send Nicole &quot;check how many stars DanielFirmans/Nicole has on GitHub and send me a screenshot&quot;; Nicole checks in the background and sends the text and screenshot back to WeChat" /><br/><b>Out and about? Send one line in WeChat</b><br/><sub>Results come back to WeChat; Feishu works too</sub></td>
-<td align="center" width="74%"><img src="docs/media/readme/remote-computer.webp" width="700" alt="On the left, Claude on a computer hands off a task in one sentence; on the right, Nicole on the phone opens an SUV sales chart on its background screen, and the result goes back to the computer" /><br/><b>AI agents on your computer can hand it tasks</b><br/><sub>One sentence in Claude Code or Codex and it gets done on the phone (<a href="docs/computer.en.md">use Nicole from a computer</a>)</sub></td>
-</tr>
-</table>
 
-| From | How |
-|---|---|
-| **Floating capsule** | In any app, tap the capsule and pick **Ask about this screen** to send it what you're looking at: "how should I reply?", "save these places"; you can also type or speak |
-| **Long-press power** | Once Nicole is the default digital assistant, long-press to call it with the current screen attached |
-| **Phone calls** | Answers and places calls for you, then writes up a summary and follow-up messages |
 
 ## Get started in three steps
 
@@ -39,16 +27,6 @@ Then try saying: "Set alarms for 9:40 and 10:00 tomorrow morning".
 > 💡 Have a computer handy? Send this to the AI agent on it and it will set everything up for you:<br/>
 > `Follow https://github.com/DanielFirmans/Nicole/blob/main/docs/install-with-agent.en.md to install Nicole on the Android phone connected over USB.`
 
-## And more
-
-<table>
-<tr>
-<td align="center" width="25%"><img src="docs/media/readme/skip-splash-ad.webp" width="150" alt="A splash ad gets skipped automatically" /><br/><sub>Splash ads, skipped in a blink</sub></td>
-<td align="center" width="25%"><img src="docs/media/readme/ask-screen-reply.webp" width="150" alt="A text message arrives; tap the capsule and ask about this screen, &quot;how should I reply?&quot;, and Nicole suggests replies for a few cases" /><br/><sub>Ask about this screen: "how should I reply?"</sub></td>
-<td align="center" width="25%"><img src="docs/media/readme/teach-skill.webp" width="150" alt="Teaching Nicole to look up an SUV sales ranking in a car app; after one demo it turns the steps into a skill" /><br/><sub>Show it once and it learns</sub></td>
-<td align="center" width="25%"><img src="docs/media/readme/memory-preference.webp" width="150" alt="Say &quot;from now on, always less ice in my coffee&quot; and a new preference appears on the memory page" /><br/><sub>Say it once, remembered for good</sub></td>
-</tr>
-</table>
 
 - **Talk while it works**: add, correct or stop at any time while a task runs; after a stop, say "continue" and it picks up where it left off.
 - **Saved and multi-step tasks**: save things you say often as templates with blanks; chain several steps and it does them in order.
